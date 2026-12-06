@@ -13,9 +13,7 @@ Give TreeFeet_plate.step to slice_model.
 import build123d as bd
 from cad import step
 
-FOOT = 10.0           # the rubber cap on the stand's leg, measured from the photograph; MEASURE IT and change this
-CLEARANCE = 0.3       # added to the bore, so the cap drops in without force
-BORE = FOOT + CLEARANCE
+BORE = 16.0           # inside diameter, as the owner set it after the 10.3 mm first try proved too narrow for the cap
 DEPTH = 8.0           # how far the cup holds the foot
 WALL_TOP = 2.0        # wall at the lip
 SPLAY = 5.0           # how much wider the outside is at the floor than at the lip, in diameter
